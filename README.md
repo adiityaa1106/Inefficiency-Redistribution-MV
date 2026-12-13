@@ -63,7 +63,7 @@ Modules imported by these scripts:
 |---|---|---|
 | `validate.py` | ~15 s | Appendix C: the solver against the exact fixed-regime formula (error ≤ 6×10⁻⁴) |
 | `check_limits.py` | ~5 s | Proposition 4.9(iii) near maturity and 4.9(iv) long-horizon limit |
-| `make_figure.py` | ~5 s | Figure 2 (`fig_s_sweep.pdf`) |
+| `make_figure.py` | ~5 s | Figure 2 (`fig_s_sweep.pdf`), and the check in its caption (in the third panel the curve for p₀ = 0.5 is within 0.01 of the other two) |
 | `fixed_exact.py` | ~2.5 min | Section 4.5: the pointwise counterexample (ratio 1.004, s = 0.988), and a grid test of s ≤ 1 (Corollary 4.10) |
 | `run_sweep.py` | ~4 min | Section 5.1: the largest and smallest s (0.998, 0.9996, 0.022, 0.121) and the share of cases where s is not monotone in the horizon (6%, 47%) |
 
