@@ -46,7 +46,7 @@ The scripts import modules from their own folder. If your Python sets
 | Script | Time | Produces |
 |---|---|---|
 | `calib.py` | ~10 s | Table 1: the two markets (s, m_R, v_R, ψ, φ, γ̄, Nash positions). Appendix C: the solver's 1+Λ and the exact fixed-regime quadrature (m_R = 0.24714, v_R = 0.28493, Λ = 0.23942) |
-| `example.py` | ~10 s | Table 2 and Section 5.2: the best and the full-information own shares, their values in bp (0.70 / 0.46 and 0.67 / −0.46, with 96%), the reach bounds against the distances to the target, and the ten-year business cycle (s = 0.883, −0.05 bp). Start of Section 5: φ(0,p₀) across horizons |
+| `example.py` | ~10 s | Table 2 and Section 5.2: the best and the full-information own shares, their values in bp (0.70 / 0.46 and 0.67 / −0.46, with 96%), the reach bounds against the distances to the target, the rescaling bound and the whole inefficiency in bp (4.18 / 2.43, recovered 17% / 19%; 43.1 / 45.7), and the ten-year business cycle (s = 0.883, −0.05 bp). Start of Section 5: φ(0,p₀) across horizons |
 | `fig_s_tp.py` | ~10 s | Figure 1, s(t,p) (minimum at t = 0: 0.822 fixed regime, 0.896 business cycle) |
 | `commit_table.py` | ~10 s | Table 3: the re-optimised own share and the cost ℓ of keeping the time-0 contract. End of Section 5.3: the gains in bp |
 | `mc_check.py` | ~20 s | Table 4 (Appendix C): Monte Carlo checks of the solver |
@@ -83,7 +83,7 @@ Modules imported by these scripts:
 
 If you use this code, please cite the paper:
 
-> A. Chouhan and Thirumulanathan D, *Inefficiency and Redistribution in a
+> A. Chauhan and Thirumulanathan D, *Inefficiency and Redistribution in a
 > Partial-Information Relative-Performance Portfolio Game*, 2026.
 
 ## Licence
