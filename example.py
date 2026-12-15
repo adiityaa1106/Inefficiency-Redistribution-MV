@@ -5,8 +5,8 @@ target (Proposition 4.15(i)), the ten-year business-cycle horizon of Section 5.2
 phi(0,p0) across horizons quoted at the start of Section 5.  All values in bp of a manager's initial wealth per
 manager per year: (criterion units)/(N T) * 1e4."""
 import numpy as np
-from contracts import Pop, nu_opt, gain
-from calib import markets, moments, nash_positions
+from contracts import Pop, nu_opt, gain, bound
+from calib import Lam, markets, moments, nash_positions
 
 LM, LV, G0 = [0.2, 0.3, 0.4], [0.6, 0.5, 0.3], np.array([2., 3., 4.])
 
@@ -30,6 +30,13 @@ def analyse(mk, thc=0.3, mo=None, verbose=True):
         print(f"   value of the best contract {G:.2f} bp;  full-information contract used under learning {Gfull:.2f} bp"
               f" ({100*Gfull/G:.0f}% of the best)")
         print("   reach xi_bar", np.round(xi, 3), "  distances |rho_i(0)-target|", np.round(np.abs(P.r0-t), 2))
+        if T == 2:   # Section 5.2, "What it is worth": rescaling bound (sharing-bound), whole inefficiency (Prop. 4.16)
+            resc = vR/2*bound(P, t)*bp
+            beyond = P.rbar**2/2*(Lam(mk) - s*s*vR)*np.sum(1/P.g)*bp
+            short = vR/2*(P.rho(nu)-t)**2/P.g*bp           # what the best contract leaves, manager by manager
+            print(f"   rescaling bound {resc:.2f} bp (best contract recovers {100*G/resc:.0f}%);"
+                  f" left by manager {np.round(short, 2)};  beyond rescaling {beyond:.1f} bp;"
+                  f"  whole inefficiency {resc+beyond:.1f} bp")
     return dict(s=s, nu=nu, nufull=nufull, G=G, Gfull=Gfull, xi=xi)
 
 if __name__ == "__main__":
