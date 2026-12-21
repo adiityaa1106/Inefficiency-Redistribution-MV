@@ -1,6 +1,6 @@
 # Inefficiency and Redistribution in a Partial-Information Relative-Performance Portfolio Game — replication code
 
-Code for the paper by **Aditya Chauhan** and **Thirumulanathan D** (IIT Kanpur).
+Code for the paper by **Aditya Chouhan** and **Thirumulanathan D** (IIT Kanpur).
 It produces every number, table and figure of Section 5 and Appendix C, and the
 numerical example in Section 4.5. It also contains numerical checks of several
 results that are proved in the paper.
@@ -83,7 +83,7 @@ Modules imported by these scripts:
 
 If you use this code, please cite the paper:
 
-> A. Chauhan and Thirumulanathan D, *Inefficiency and Redistribution in a
+> A. Chouhan and Thirumulanathan D, *Inefficiency and Redistribution in a
 > Partial-Information Relative-Performance Portfolio Game*, 2026.
 
 ## Licence
